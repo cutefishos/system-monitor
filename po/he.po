@@ -1,0 +1,627 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-system-monitor\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-11-23 23:43+0800\n"
+"PO-Revision-Date: 2026-12-31 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. TRANSLATORS: a browser's helper process, such as "Chromium (Renderer)".
+#: src/monitor.cpp src/processlist.cpp
+#, python-brace-format
+msgid "{name} ({helper})"
+msgstr "{name} ({helper})"
+
+#: src/monitor.cpp
+msgid "The process has already exited."
+msgstr "התהליך כבר הסתיים."
+
+#: src/monitor.cpp
+msgid "The application has already quit."
+msgstr "היישום כבר נסגר."
+
+#: src/monitor.cpp
+msgid "This application cannot be quit here."
+msgstr "לא ניתן לסגור את היישום הזה מכאן."
+
+#: src/monitor.cpp
+msgid "This process cannot be ended here."
+msgstr "לא ניתן לסיים את התהליך הזה מכאן."
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "Unable to open the process: {error}"
+msgstr "לא ניתן לפתוח את התהליך. {error}"
+
+#: src/monitor.cpp
+msgid "You can only end your own processes."
+msgstr "אפשר לסיים רק תהליכים שלך."
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "Unable to end the process: {error}"
+msgstr "לא ניתן לסיים את התהליך. {error}"
+
+#: src/monitor.cpp
+msgid "B"
+msgstr "B"
+
+#: src/monitor.cpp
+msgid "KiB"
+msgstr "KiB"
+
+#: src/monitor.cpp
+msgid "MiB"
+msgstr "MiB"
+
+#: src/monitor.cpp
+msgid "GiB"
+msgstr "GiB"
+
+#: src/monitor.cpp
+msgid "TiB"
+msgstr "TiB"
+
+#. TRANSLATORS: a size, such as "1.5 MiB".
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{value} {unit}"
+msgstr "{value} {unit}"
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{size}/s"
+msgstr "{size} לשנייה"
+
+#. TRANSLATORS: days and hours, such as "3 d 4 h".
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{days} d {hours} h"
+msgstr "{days} י׳ {hours} שע׳"
+
+#. TRANSLATORS: hours and minutes, such as "2 h 5 min".
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{hours} h {minutes} min"
+msgstr "{hours} שע׳ {minutes} דק׳"
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{minutes} min"
+msgstr "{minutes} דק׳"
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{seconds} s"
+msgstr "{seconds} שנ׳"
+
+#: src/procreader.cpp
+msgid "Running"
+msgstr "פעיל"
+
+#: src/procreader.cpp
+msgid "Sleeping"
+msgstr "במצב שינה"
+
+#: src/procreader.cpp
+msgid "Waiting for I/O"
+msgstr "ממתין לקלט או לפלט"
+
+#: src/procreader.cpp
+msgid "Stopped"
+msgstr "נעצר"
+
+#: src/procreader.cpp
+msgid "Zombie"
+msgstr "זומבי"
+
+#: src/procreader.cpp
+msgid "Renderer"
+msgstr "מנוע תצוגה"
+
+#: src/procreader.cpp
+msgid "Extension"
+msgstr "הרחבה"
+
+#: src/procreader.cpp src/views/mainwindow.cpp
+msgid "GPU"
+msgstr "מעבד גרפי"
+
+#: src/procreader.cpp
+msgid "Zygote"
+msgstr "Zygote"
+
+#: src/procreader.cpp src/views/mainwindow.cpp
+msgid "Network"
+msgstr "רשת"
+
+#: src/procreader.cpp
+msgid "Audio"
+msgstr "שמע"
+
+#: src/procreader.cpp src/views/resourcepage.cpp
+msgid "Storage"
+msgstr "אחסון"
+
+#: src/procreader.cpp
+msgid "Video Capture"
+msgstr "לכידת וידאו"
+
+#: src/procreader.cpp
+msgid "Utility"
+msgstr "כלי עזר"
+
+#: src/procreader.cpp
+msgid "System information is unavailable."
+msgstr "מידע המערכת אינו זמין."
+
+#: src/views/chartcard.cpp
+msgid "Now"
+msgstr "עכשיו"
+
+#: src/views/mainwindow.cpp src/views/summarycard.cpp
+msgid "Processes"
+msgstr "תהליכים"
+
+#: src/views/mainwindow.cpp src/views/processdetails.cpp
+#: src/views/processespage.cpp
+msgid "CPU"
+msgstr "מעבד"
+
+#: src/views/mainwindow.cpp src/views/processdetails.cpp
+#: src/views/processespage.cpp
+msgid "Memory"
+msgstr "זיכרון"
+
+#: src/views/mainwindow.cpp
+msgid "Disk"
+msgstr "דיסק"
+
+#. TRANSLATORS: one of several GPUs in the sidebar, such as "GPU 2".
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "GPU {number}"
+msgstr "מעבד גרפי {number}"
+
+#: src/views/mainwindow.cpp cutefish-system-monitor.desktop
+msgid "System Monitor"
+msgstr "צג המערכת"
+
+#: src/views/mainwindow.cpp
+msgid "Details"
+msgstr "פרטים"
+
+#: src/views/mainwindow.cpp
+msgid "Copy Process ID"
+msgstr "העתקת מזהה התהליך"
+
+#: src/views/mainwindow.cpp
+msgid "Quit"
+msgstr "יציאה"
+
+#: src/views/mainwindow.cpp
+msgid "Force Quit"
+msgstr "כפיית יציאה"
+
+#: src/views/mainwindow.cpp
+msgid "About System Monitor"
+msgstr "על צג המערכת"
+
+#: src/views/mainwindow.cpp
+msgid "Hide System Monitor"
+msgstr "הסתרת צג המערכת"
+
+#: src/views/mainwindow.cpp
+msgid "Quit System Monitor"
+msgstr "יציאה מצג המערכת"
+
+#: src/views/mainwindow.cpp
+msgid "Edit"
+msgstr "עריכה"
+
+#: src/views/mainwindow.cpp
+msgid "Find"
+msgstr "חיפוש"
+
+#: src/views/mainwindow.cpp
+msgid "View"
+msgstr "תצוגה"
+
+#: src/views/mainwindow.cpp
+msgid "Window"
+msgstr "חלון"
+
+#: src/views/mainwindow.cpp
+msgid "Minimize"
+msgstr "מזעור"
+
+#: src/views/mainwindow.cpp
+msgid "Zoom"
+msgstr "שינוי גודל"
+
+#: src/views/mainwindow.cpp
+msgid "Update Every Second"
+msgstr "עדכון בכל שנייה"
+
+#: src/views/mainwindow.cpp
+msgid "Update Every 2 Seconds"
+msgstr "עדכון בכל 2 שניות"
+
+#: src/views/mainwindow.cpp
+msgid "Update Every 5 Seconds"
+msgstr "עדכון בכל 5 שניות"
+
+#: src/views/mainwindow.cpp
+msgid "Shows what your computer is doing."
+msgstr "הצגת הפעילות במחשב שלך."
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Force quit {name}?"
+msgstr "לכפות יציאה מ־{name}?"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Quit {name}?"
+msgstr "לצאת מ־{name}?"
+
+#: src/views/mainwindow.cpp
+msgid "All of its processes will stop immediately. Unsaved work may be lost."
+msgstr "כל התהליכים של היישום ייעצרו מיד. עבודה שלא נשמרה עלולה ללכת לאיבוד."
+
+#: src/views/mainwindow.cpp
+msgid "The application will be asked to quit. Unsaved work may be lost."
+msgstr "היישום יתבקש להיסגר. עבודה שלא נשמרה עלולה ללכת לאיבוד."
+
+#: src/views/mainwindow.cpp
+msgid "The process will stop immediately. Unsaved work may be lost."
+msgstr "התהליך ייעצר מיד. עבודה שלא נשמרה עלולה ללכת לאיבוד."
+
+#: src/views/mainwindow.cpp
+msgid "The process will be asked to quit. Unsaved work may be lost."
+msgstr "התהליך יתבקש להסתיים. עבודה שלא נשמרה עלולה ללכת לאיבוד."
+
+#: src/views/mainwindow.cpp src/views/summarycard.cpp
+msgid "Collecting data…"
+msgstr "איסוף נתונים…"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{n} logical processor"
+msgid_plural "{n} logical processors"
+msgstr[0] "מעבד לוגי {n}"
+msgstr[1] "{n} מעבדים לוגיים"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Write {rate}"
+msgstr "כתיבה {rate}"
+
+#: src/views/mainwindow.cpp src/views/resourcepage.cpp
+msgid "Powered off"
+msgstr "כבוי"
+
+#: src/views/processdetails.cpp
+msgid "Command"
+msgstr "פקודה"
+
+#: src/views/processdetails.cpp src/views/processespage.cpp
+msgid "Name"
+msgstr "שם"
+
+#: src/views/processdetails.cpp src/views/processespage.cpp
+msgid "PID"
+msgstr "מזהה תהליך"
+
+#: src/views/processdetails.cpp
+msgid "Resident memory"
+msgstr "זיכרון תושב"
+
+#: src/views/processdetails.cpp
+msgid "Disk read"
+msgstr "קריאה מהדיסק"
+
+#: src/views/processdetails.cpp
+msgid "Disk write"
+msgstr "כתיבה לדיסק"
+
+#: src/views/processdetails.cpp
+msgid "Threads"
+msgstr "תהליכונים"
+
+#: src/views/processdetails.cpp
+msgid "Running time"
+msgstr "זמן ריצה"
+
+#: src/views/processdetails.cpp
+msgid "Open files"
+msgstr "קבצים פתוחים"
+
+#: src/views/processdetails.cpp
+msgid "Parent process"
+msgstr "תהליך אב"
+
+#: src/views/processdetails.cpp
+msgid "Nice value"
+msgstr "ערך Nice"
+
+#: src/views/processdetails.cpp
+msgid "Unit"
+msgstr "יחידה"
+
+#: src/views/processdetails.cpp
+msgid "Executable"
+msgstr "קובץ הפעלה"
+
+#: src/views/processdetails.cpp
+msgid "Application quit"
+msgstr "היישום נסגר"
+
+#: src/views/processdetails.cpp
+msgid "Process exited"
+msgstr "התהליך הסתיים"
+
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "PID {pid}"
+msgstr "מזהה תהליך {pid}"
+
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "{count} process"
+msgid_plural "{count} processes"
+msgstr[0] "תהליך {count}"
+msgstr[1] "{count} תהליכים"
+
+#. TRANSLATORS: a disk rate and the amount since the process started, such as "1.2 MiB/s, 340.5 MiB in total".
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "{rate}, {total} in total"
+msgstr "{rate}, סך הכול {total}"
+
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "{name} ({pid})"
+msgstr "{name} ({pid})"
+
+#. TRANSLATORS: how long a process has run and when it started, such as "2 h 5 min, since 14:03".
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "{duration}, since {time}"
+msgstr "{duration}, מאז {time}"
+
+#: src/views/processdetails.cpp
+msgid "Application Details"
+msgstr "פרטי היישום"
+
+#: src/views/processdetails.cpp
+msgid "Process Details"
+msgstr "פרטי התהליך"
+
+#: src/views/processespage.cpp src/views/resourcepage.cpp
+msgid "Read"
+msgstr "קריאה"
+
+#: src/views/processespage.cpp src/views/resourcepage.cpp
+msgid "Write"
+msgstr "כתיבה"
+
+#: src/views/processespage.cpp
+msgid "Applications"
+msgstr "יישומים"
+
+#: src/views/processespage.cpp
+msgid "My Processes"
+msgstr "התהליכים שלי"
+
+#: src/views/processespage.cpp
+msgid "All Processes"
+msgstr "כל התהליכים"
+
+#: src/views/processespage.cpp
+msgid "Search processes"
+msgstr "חיפוש תהליכים"
+
+#: src/views/processespage.cpp
+msgid "No applications found"
+msgstr "לא נמצאו יישומים"
+
+#: src/views/processespage.cpp
+msgid "No processes found"
+msgstr "לא נמצאו תהליכים"
+
+#: src/views/processespage.cpp
+msgid "Try a different name, user, or process ID."
+msgstr "אפשר לנסות שם אחר, משתמש אחר או מזהה תהליך אחר."
+
+#: src/views/resourcepage.cpp
+msgid "Logical processors"
+msgstr "מעבדים לוגיים"
+
+#: src/views/resourcepage.cpp
+msgid "In use"
+msgstr "בשימוש"
+
+#: src/views/resourcepage.cpp
+msgid "Available"
+msgstr "זמין"
+
+#: src/views/resourcepage.cpp
+msgid "Cached"
+msgstr "במטמון"
+
+#: src/views/resourcepage.cpp
+msgid "Total memory"
+msgstr "סך הזיכרון"
+
+#: src/views/resourcepage.cpp
+msgid "Swap"
+msgstr "שטח החלפה"
+
+#: src/views/resourcepage.cpp
+msgid "Download"
+msgstr "הורדה"
+
+#: src/views/resourcepage.cpp
+msgid "Upload"
+msgstr "העלאה"
+
+#: src/views/resourcepage.cpp
+msgid "Total received"
+msgstr "סך הכול התקבלו"
+
+#: src/views/resourcepage.cpp
+msgid "Total sent"
+msgstr "סך הכול נשלחו"
+
+#: src/views/resourcepage.cpp
+msgid "Network interfaces"
+msgstr "ממשקי רשת"
+
+#: src/views/resourcepage.cpp
+msgid "State"
+msgstr "מצב"
+
+#: src/views/resourcepage.cpp
+msgid "Hardware address"
+msgstr "כתובת חומרה"
+
+#: src/views/resourcepage.cpp
+msgid "Device"
+msgstr "התקן"
+
+#: src/views/resourcepage.cpp
+msgid "Capacity"
+msgstr "קיבולת"
+
+#: src/views/resourcepage.cpp
+msgid "Used"
+msgstr "בשימוש"
+
+#: src/views/resourcepage.cpp
+msgid "File system"
+msgstr "מערכת קבצים"
+
+#: src/views/resourcepage.cpp
+msgid "Driver"
+msgstr "מנהל התקן"
+
+#: src/views/resourcepage.cpp
+msgid "Activity"
+msgstr "פעילות"
+
+#: src/views/resourcepage.cpp
+msgid "Video encoder"
+msgstr "מקודד וידאו"
+
+#: src/views/resourcepage.cpp
+msgid "Video decoder"
+msgstr "מפענח וידאו"
+
+#: src/views/resourcepage.cpp
+msgid "Temperature"
+msgstr "טמפרטורה"
+
+#: src/views/resourcepage.cpp
+msgid "Clock speed"
+msgstr "מהירות שעון"
+
+#: src/views/resourcepage.cpp
+msgid "Memory clock"
+msgstr "תדר הזיכרון"
+
+#: src/views/resourcepage.cpp
+msgid "Video memory"
+msgstr "זיכרון וידאו"
+
+#: src/views/resourcepage.cpp
+msgid "Power"
+msgstr "הספק"
+
+#: src/views/resourcepage.cpp
+msgid "Processor activity"
+msgstr "פעילות המעבד"
+
+#: src/views/resourcepage.cpp
+msgid "Memory usage"
+msgstr "שימוש בזיכרון"
+
+#: src/views/resourcepage.cpp
+msgid "Network activity"
+msgstr "פעילות רשת"
+
+#: src/views/resourcepage.cpp
+msgid "Disk activity"
+msgstr "פעילות הדיסק"
+
+#: src/views/resourcepage.cpp
+msgid "Graphics activity"
+msgstr "פעילות המעבד הגרפי"
+
+#: src/views/resourcepage.cpp
+msgid "Graphics temperature"
+msgstr "טמפרטורת המעבד הגרפי"
+
+#: src/views/resourcepage.cpp
+#, python-brace-format
+msgid "{used} of {total} in use"
+msgstr "בשימוש {used} מתוך {total}"
+
+#: src/views/resourcepage.cpp
+msgid "Physical network interfaces"
+msgstr "ממשקי רשת פיזיים"
+
+#: src/views/resourcepage.cpp
+msgid "Physical disks"
+msgstr "דיסקים פיזיים"
+
+#: src/views/resourcepage.cpp
+#, python-brace-format
+msgid "{n} second"
+msgid_plural "{n} seconds"
+msgstr[0] "{n} שנ׳"
+msgstr[1] "{n} שניות"
+
+#: src/views/resourcepage.cpp
+#, python-brace-format
+msgid "CPU {number}"
+msgstr "מעבד {number}"
+
+#: src/views/resourcepage.cpp
+msgid "Not configured"
+msgstr "לא הוגדר"
+
+#: src/views/resourcepage.cpp
+msgid "Connected"
+msgstr "מחובר"
+
+#: src/views/resourcepage.cpp
+msgid "Disconnected"
+msgstr "מנותק"
+
+#: src/views/resourcepage.cpp
+msgid "Unknown"
+msgstr "לא ידוע"
+
+#: src/views/resourcepage.cpp
+#, python-brace-format
+msgid "{used} of {total}"
+msgstr "{used} מתוך {total}"
+
+#: src/views/resourcepage.cpp
+msgid "Active"
+msgstr "פעיל"
+
+#: cutefish-system-monitor.desktop
+msgid "View resource usage and manage running processes"
+msgstr "הצגת ניצול המשאבים וניהול תהליכים פעילים"
+
+#: cutefish-system-monitor.desktop
+msgid "CPU;Memory;Network;Disk;Processes;"
+msgstr "מעבד;זיכרון;רשת;דיסק;תהליכים;"
