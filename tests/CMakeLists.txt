@@ -5,6 +5,7 @@ find_package(GTest REQUIRED)
 include(GoogleTest)
 
 add_executable(system-monitor-tests
+    applicationlookup_test.cpp
     gpu_test.cpp
     main.cpp
     monitor_test.cpp

@@ -1,6 +1,7 @@
 // SPDX-FileCopyrightText: 2026 Reion Wong <reionwong@gmail.com>
 // SPDX-License-Identifier: BSD-3-Clause
 
+#include "applicationlookup.h"
 #include "icons.h"
 #include "monitor.h"
 #include "preferences.h"
@@ -70,21 +71,7 @@ int main(int argc, char** argv)
     }
 
     base::ApplicationRegistry& registry = base::ApplicationRegistry::instance();
-    ApplicationLookup lookup;
-    lookup.resolve = [&registry](const std::string& name, const std::string& program) -> std::optional<DesktopApplication> {
-        const auto entry = registry.resolveWindow(name, {}, program, name);
-        if (!entry)
-            return std::nullopt;
-        return DesktopApplication{entry->id, entry->name, entry->icon, entry->noDisplay, entry->hidden};
-    };
-    lookup.byId = [&registry](const std::string& id) -> std::optional<DesktopApplication> {
-        const auto entry = registry.byId(id);
-        if (!entry)
-            return std::nullopt;
-        return DesktopApplication{entry->id, entry->name, entry->icon, entry->noDisplay, entry->hidden};
-    };
-
-    Monitor monitor(lookup, Preferences::defaultPath());
+    Monitor monitor(applicationLookup(registry), Preferences::defaultPath());
     const base::Subscription applications = registry.changed.connect([&monitor] { monitor.applicationsChanged(); });
     MainWindow window(monitor);
 

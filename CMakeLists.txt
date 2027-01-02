@@ -16,6 +16,7 @@ find_package(PkgConfig REQUIRED)
 pkg_check_modules(ICU REQUIRED IMPORTED_TARGET icu-uc icu-i18n)
 
 add_library(monitor-backend STATIC
+    src/applicationlookup.cpp
     src/diskreader.cpp
     src/fileutil.cpp
     src/gpureader.cpp
